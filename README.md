@@ -18,6 +18,8 @@ Topics explored include:
 - Variance and standard deviation
 - Correlation and covariance
 - Data interpretation through visualization
+- Linear Regression
+- T Stats, P values, Confidence Intervals
 
 ### Linear Algebra
 Exploring the geometric foundations behind machine learning algorithms.
